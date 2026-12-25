@@ -1,0 +1,651 @@
+import pypandoc, os, textwrap
+content = r"""# CẨM NANG CHUYÊN SÂU VỀ CƠ THỂ NGƯỜI
+## Khám phá cấu trúc, hoạt động, khả năng tự sửa chữa và giới hạn của con người
+
+**Tài liệu tham khảo định hướng:** *The Body: A Guide for Occupants* – Bill Bryson (2019)  
+**Loại tài liệu:** Biên soạn khoa học phổ thông có chiều sâu; không phải bản dịch, bản tóm tắt chương-by-chương hay bản thay thế tác phẩm gốc.  
+**Mục tiêu:** Giúp người đọc hiểu cơ thể từ tế bào đến hệ cơ quan, biết cách diễn giải các hiện tượng sinh học thường ngày và nhận diện giới hạn của kiến thức y học.
+
+---
+
+## Mục lục
+
+1. Cơ thể người: một hệ thống sống thống nhất
+2. Từ nguyên tử đến tế bào
+3. Da, tóc và hàng rào bảo vệ
+4. Hệ vi sinh vật: chúng ta không sống một mình
+5. Não bộ và hệ thần kinh
+6. Các giác quan và vùng đầu – cổ
+7. Tim, máu và hệ tuần hoàn
+8. Hóa học của sự sống: nước, hormone và chuyển hóa
+9. Bộ xương, cơ bắp và vận động
+10. Thăng bằng và định hướng
+11. Hệ miễn dịch
+12. Phổi và hô hấp
+13. Dinh dưỡng và tiêu hóa
+14. Thận, gan và hệ bài tiết
+15. Giấc ngủ và đồng hồ sinh học
+16. Sinh sản, thụ thai và phát triển
+17. Đau, stress và phản ứng thần kinh
+18. Bệnh tật, ung thư và lão hóa
+19. Y học hiện đại: sức mạnh và giới hạn
+20. Những nguyên tắc thực tế để chăm sóc cơ thể
+21. Các câu hỏi tự kiểm tra
+22. Thuật ngữ cốt lõi
+23. Tài liệu tham khảo và đọc thêm
+
+---
+
+# 1. Cơ thể người: một hệ thống sống thống nhất
+
+Ta thường nghĩ cơ thể là tập hợp các bộ phận: tim để bơm máu, phổi để thở, dạ dày để tiêu hóa, não để suy nghĩ. Cách nhìn này đúng nhưng chưa đủ. Cơ thể là một mạng lưới liên kết, trong đó thay đổi ở một hệ có thể tác động đến nhiều hệ khác.
+
+Ví dụ, khi chạy:
+- Cơ bắp tiêu thụ ATP và cần thêm oxy, glucose.
+- Tim tăng nhịp và cung lượng để đưa máu đến cơ.
+- Phổi tăng thông khí để trao đổi khí.
+- Mạch máu điều chỉnh phân phối máu.
+- Não và hệ thần kinh tự chủ phối hợp vận động, nhịp tim và hô hấp.
+- Tuyến mồ hôi và mạch máu da hỗ trợ thải nhiệt.
+
+Không có cơ quan nào làm việc hoàn toàn độc lập.
+
+## 1.1. Các cấp độ tổ chức
+
+| Cấp độ | Ý nghĩa | Ví dụ |
+|---|---|---|
+| Nguyên tử, phân tử | Thành phần hóa học | Carbon, nước, protein |
+| Bào quan | Cấu trúc thực hiện nhiệm vụ trong tế bào | Ty thể, nhân |
+| Tế bào | Đơn vị sống cơ bản | Tế bào thần kinh |
+| Mô | Nhóm tế bào và chất nền phối hợp | Mô cơ |
+| Cơ quan | Nhiều loại mô cùng tạo chức năng | Tim |
+| Hệ cơ quan | Nhiều cơ quan phối hợp | Hệ tuần hoàn |
+| Cơ thể | Toàn bộ hệ thống sống | Con người |
+
+## 1.2. Nội môi và cân bằng động
+
+Cơ thể duy trì môi trường bên trong tương đối ổn định, gọi là **hằng định nội môi (homeostasis)**. Đây không phải trạng thái bất động mà là sự điều chỉnh liên tục.
+
+Các biến số quan trọng gồm:
+- Nhiệt độ cơ thể.
+- Nồng độ glucose máu.
+- pH máu.
+- Nồng độ ion và nước.
+- Huyết áp và lượng oxy.
+- Nồng độ carbon dioxide.
+
+Một ví dụ là điều hòa thân nhiệt: khi nóng, cơ thể tăng tiết mồ hôi và giãn mạch da; khi lạnh, cơ thể co mạch da và có thể run cơ để tạo nhiệt.
+
+**Phản hồi âm** là cơ chế phổ biến: khi một biến số lệch khỏi vùng điều chỉnh, cơ thể tạo phản ứng chống lại độ lệch. Điều hòa đường huyết bằng insulin và glucagon là ví dụ điển hình.
+
+---
+
+# 2. Từ nguyên tử đến tế bào
+
+## 2.1. Cơ thể được tạo nên từ những gì?
+
+Cơ thể chứa nhiều nước và các hợp chất hữu cơ như protein, lipid, carbohydrate và acid nucleic. Tỷ lệ thành phần thay đổi theo tuổi, giới tính sinh học, thành phần cơ thể và tình trạng sức khỏe; không nên coi một tỷ lệ duy nhất là đúng cho tất cả mọi người.
+
+- **Nước:** dung môi cho phản ứng sinh hóa, vận chuyển chất và điều hòa nhiệt.
+- **Protein:** enzyme, cấu trúc, vận chuyển, miễn dịch và tín hiệu.
+- **Lipid:** màng tế bào, dự trữ năng lượng, hormone và cách nhiệt.
+- **Carbohydrate:** nguồn năng lượng và thành phần của một số cấu trúc tế bào.
+- **DNA và RNA:** lưu trữ, truyền đạt và sử dụng thông tin di truyền.
+
+## 2.2. Tế bào – đơn vị cơ bản của sự sống
+
+Mỗi tế bào có màng bao bọc, hệ thống chuyển hóa và cơ chế trao đổi thông tin. Những loại tế bào khác nhau được chuyên hóa cho các nhiệm vụ khác nhau.
+
+Một số cấu trúc quan trọng:
+- **Màng tế bào:** kiểm soát trao đổi chất và tiếp nhận tín hiệu.
+- **Nhân:** chứa phần lớn DNA của tế bào.
+- **Ty thể:** tham gia tạo ATP thông qua chuyển hóa năng lượng.
+- **Ribosome:** tổng hợp protein.
+- **Lưới nội chất và bộ máy Golgi:** tổng hợp, xử lý và vận chuyển nhiều phân tử.
+- **Lysosome:** phân giải và tái chế vật chất trong tế bào.
+
+## 2.3. ATP – đồng tiền năng lượng
+
+ATP (adenosine triphosphate) là phân tử trung gian cung cấp năng lượng trực tiếp cho nhiều hoạt động: co cơ, vận chuyển chủ động qua màng, tổng hợp phân tử và dẫn truyền tín hiệu.
+
+Thức ăn không biến thành năng lượng cơ học một cách trực tiếp. Cơ thể phải tiêu hóa, hấp thu, chuyển hóa và điều phối năng lượng qua các con đường sinh hóa.
+
+## 2.4. DNA, gene và biểu hiện gene
+
+DNA chứa thông tin di truyền. Gene là những đoạn DNA có chức năng tạo sản phẩm RNA hoặc protein. Tuy nhiên, gene không phải bản thiết kế cứng nhắc quyết định toàn bộ số phận một người.
+
+Biểu hiện gene chịu ảnh hưởng của:
+- Loại tế bào và giai đoạn phát triển.
+- Tín hiệu hormone và môi trường tế bào.
+- Dinh dưỡng, stress và một số yếu tố môi trường.
+- Các cơ chế điều hòa biểu sinh.
+
+Hai tế bào có thể mang gần như cùng bộ gene nhưng hoạt động rất khác nhau vì chúng bật/tắt những nhóm gene khác nhau.
+
+## 2.5. Phân chia tế bào và chết tế bào có kiểm soát
+
+Tế bào cần được thay mới ở nhiều mô. Quá trình phân chia phải được kiểm soát chặt chẽ. Cơ thể cũng loại bỏ một số tế bào bằng **apoptosis** – chết tế bào theo chương trình. Khi kiểm soát phân chia và sửa chữa DNA bị rối loạn, nguy cơ hình thành ung thư có thể tăng.
+
+---
+
+# 3. Da, tóc và hàng rào bảo vệ
+
+Da là cơ quan lớn, tạo ranh giới giữa cơ thể và môi trường.
+
+## 3.1. Các lớp chính
+
+- **Biểu bì:** lớp ngoài, có tế bào sừng và hàng rào bảo vệ.
+- **Trung bì:** chứa collagen, elastin, mạch máu, thần kinh, nang lông và tuyến.
+- **Mô dưới da:** giàu mô mỡ và mô liên kết, góp phần cách nhiệt, dự trữ năng lượng và giảm chấn động.
+
+Da có nhiều chức năng: ngăn mất nước, hạn chế tác nhân xâm nhập, cảm nhận nhiệt và đau, điều hòa nhiệt, tham gia tổng hợp vitamin D khi có tia UV phù hợp.
+
+## 3.2. Mồ hôi và điều hòa nhiệt
+
+Mồ hôi làm mát cơ thể chủ yếu nhờ bay hơi. Độ ẩm cao khiến mồ hôi bay hơi kém, vì vậy cảm giác nóng bức có thể tăng dù nhiệt độ không đổi.
+
+Mồ hôi không phải phương pháp “thải độc” chính. Gan và thận mới là các cơ quan chủ chốt trong chuyển hóa, xử lý và đào thải nhiều chất.
+
+## 3.3. Tóc, móng và lão hóa da
+
+Tóc và móng hình thành từ tế bào biểu mô chuyên hóa, giàu keratin. Lão hóa da chịu tác động của tuổi, di truyền, ánh nắng, hút thuốc, môi trường và nhiều yếu tố khác. Chống nắng giúp giảm tổn thương do tia cực tím, nhưng không thể đảo ngược hoàn toàn mọi thay đổi sinh học.
+
+---
+
+# 4. Hệ vi sinh vật: chúng ta không sống một mình
+
+Cơ thể người là môi trường sống của nhiều vi sinh vật, đặc biệt tại ruột, da và khoang miệng. Tập hợp gene của cộng đồng vi sinh vật được gọi là **hệ gene vi sinh vật (microbiome)**; còn cộng đồng sinh vật được gọi là microbiota.
+
+## 4.1. Vi sinh vật có ích như thế nào?
+
+Một số vi sinh vật đường ruột có thể:
+- Lên men chất xơ mà enzyme người không tiêu hóa được.
+- Tạo các acid béo chuỗi ngắn.
+- Tương tác với hệ miễn dịch.
+- Cạnh tranh vị trí và nguồn dinh dưỡng với một số mầm bệnh.
+
+Tuy nhiên, không phải mọi vi khuẩn đều có lợi và không có một “hệ vi sinh hoàn hảo” giống nhau cho tất cả mọi người.
+
+## 4.2. Kháng sinh và hệ vi sinh
+
+Kháng sinh cần thiết để điều trị nhiễm khuẩn phù hợp, nhưng có thể ảnh hưởng cả vi khuẩn gây bệnh lẫn một phần vi khuẩn có lợi. Không nên tự dùng kháng sinh, dùng lại đơn cũ hoặc ngừng thuốc tùy tiện.
+
+**Điểm cần nhớ:** hệ vi sinh là một hệ sinh thái biến động; chế độ ăn, thuốc, tuổi và môi trường đều có thể ảnh hưởng đến nó.
+
+---
+
+# 5. Não bộ và hệ thần kinh
+
+Não là trung tâm xử lý thông tin, phối hợp hành vi, vận động, cảm xúc, trí nhớ và nhiều chức năng tự động. Nhưng não không hoạt động một mình: tủy sống, dây thần kinh ngoại biên, giác quan, hormone và hệ miễn dịch đều tham gia.
+
+## 5.1. Neuron và synapse
+
+Neuron là tế bào có khả năng tiếp nhận và truyền tín hiệu. Một neuron điển hình có:
+- Thân tế bào.
+- Sợi nhánh nhận tín hiệu.
+- Sợi trục truyền tín hiệu.
+- Đầu tận cùng tạo kết nối với tế bào khác.
+
+Tại synapse, tín hiệu có thể được truyền bằng chất dẫn truyền thần kinh hoặc cơ chế điện trực tiếp ở một số loại synapse.
+
+## 5.2. Các vùng chức năng lớn
+
+- **Đại não:** nhận thức, ngôn ngữ, trí nhớ, cảm giác và vận động có ý thức.
+- **Tiểu não:** phối hợp vận động, học vận động và điều chỉnh thăng bằng.
+- **Thân não:** nhiều chức năng sống thiết yếu như điều hòa hô hấp, nhịp tim và trạng thái thức tỉnh.
+- **Vùng dưới đồi:** điều hòa nhiệt, đói, khát, nhịp sinh học và kết nối thần kinh – nội tiết.
+
+Không nên hiểu mỗi vùng não chỉ làm đúng một việc. Nhiều chức năng phức tạp là kết quả của mạng lưới phân tán.
+
+## 5.3. Tính mềm dẻo thần kinh
+
+**Neuroplasticity** là khả năng hệ thần kinh thay đổi kết nối và cách hoạt động theo trải nghiệm, học tập, luyện tập hoặc sau tổn thương. Khả năng này không có nghĩa não có thể phục hồi mọi tổn thương, nhưng giải thích vì sao thực hành lặp lại và phục hồi chức năng có thể cải thiện một số kỹ năng.
+
+## 5.4. Trí nhớ
+
+Có thể phân biệt khái quát:
+- Trí nhớ làm việc: giữ và thao tác thông tin trong thời gian ngắn.
+- Trí nhớ dài hạn: lưu giữ thông tin lâu hơn.
+- Trí nhớ khai báo: sự kiện và kiến thức có thể diễn đạt.
+- Trí nhớ kỹ năng: các kỹ năng vận động hoặc thói quen.
+
+Trí nhớ không giống một tệp video được lưu nguyên vẹn. Khi nhớ lại, não tái dựng thông tin và có thể chịu ảnh hưởng của bối cảnh, cảm xúc và những lần nhớ trước.
+
+---
+
+# 6. Các giác quan và vùng đầu – cổ
+
+## 6.1. Thị giác
+
+Ánh sáng đi qua giác mạc và thủy tinh thể, được hội tụ lên võng mạc. Tế bào cảm thụ ánh sáng chuyển tín hiệu thành xung thần kinh, truyền qua dây thần kinh thị giác đến các vùng xử lý thị giác của não.
+
+Mắt không đơn giản là một chiếc máy ảnh. Não diễn giải tín hiệu, kết hợp với trí nhớ và sự chú ý để tạo trải nghiệm nhìn.
+
+## 6.2. Thính giác
+
+Sóng âm làm rung màng nhĩ, truyền qua chuỗi xương con ở tai giữa đến ốc tai. Tế bào lông trong ốc tai chuyển rung động thành tín hiệu thần kinh. Tổn thương tế bào lông do tiếng ồn lớn có thể gây mất thính lực và thường khó hồi phục.
+
+## 6.3. Khứu giác và vị giác
+
+Khứu giác nhận diện phân tử bay hơi; vị giác nhận biết các nhóm vị cơ bản. Hương vị thực phẩm là kết quả phối hợp của vị giác, khứu giác, nhiệt độ, kết cấu và cảm giác trong miệng.
+
+## 6.4. Miệng, răng và họng
+
+Răng nghiền thức ăn; nước bọt làm ẩm và bắt đầu tiêu hóa một số thành phần. Lưỡi hỗ trợ nếm, tạo viên thức ăn và nuốt. Khi nuốt, các cơ chế phối hợp giúp thức ăn đi vào thực quản thay vì đường thở.
+
+---
+
+# 7. Tim, máu và hệ tuần hoàn
+
+## 7.1. Tim là một máy bơm cơ học – điện học
+
+Tim có bốn buồng: hai tâm nhĩ và hai tâm thất. Van tim giúp dòng máu đi theo hướng phù hợp. Hệ dẫn truyền điện tạo và lan truyền tín hiệu để cơ tim co bóp có nhịp.
+
+Chu trình khái quát:
+1. Máu từ cơ thể trở về tim phải.
+2. Tim phải bơm máu đến phổi để trao đổi khí.
+3. Máu giàu oxy trở về tim trái.
+4. Tim trái bơm máu đến các mô.
+
+## 7.2. Mạch máu
+
+- **Động mạch:** đưa máu rời tim.
+- **Tiểu động mạch:** điều chỉnh sức cản và phân phối dòng máu.
+- **Mao mạch:** nơi trao đổi khí, chất dinh dưỡng và chất thải với mô.
+- **Tĩnh mạch:** đưa máu trở về tim; nhiều tĩnh mạch có van hỗ trợ chống chảy ngược.
+
+## 7.3. Máu gồm những gì?
+
+- **Hồng cầu:** vận chuyển phần lớn oxy nhờ hemoglobin.
+- **Bạch cầu:** tham gia miễn dịch.
+- **Tiểu cầu:** tham gia cầm máu.
+- **Huyết tương:** phần dịch mang protein, chất dinh dưỡng, hormone, điện giải và chất thải.
+
+## 7.4. Huyết áp
+
+Huyết áp phản ánh áp lực của máu lên thành động mạch. Nó thay đổi theo thời điểm, tư thế, hoạt động, stress và kỹ thuật đo. Tăng huyết áp kéo dài làm tăng nguy cơ bệnh tim mạch, đột quỵ và tổn thương thận.
+
+Một lần đo cao chưa đủ để tự kết luận bệnh. Cần đo đúng kỹ thuật, lặp lại theo hướng dẫn và đánh giá trong bối cảnh lâm sàng.
+
+---
+
+# 8. Hóa học của sự sống: nước, hormone và chuyển hóa
+
+## 8.1. Chuyển hóa
+
+Chuyển hóa gồm toàn bộ phản ứng hóa học giúp cơ thể duy trì sự sống:
+- **Dị hóa:** phân giải phân tử để giải phóng năng lượng hoặc nguyên liệu.
+- **Đồng hóa:** sử dụng năng lượng và nguyên liệu để tổng hợp cấu trúc mới.
+
+Năng lượng tiêu hao gồm chuyển hóa lúc nghỉ, hoạt động thể lực, hoạt động sinh nhiệt liên quan thức ăn và các hoạt động thường ngày.
+
+## 8.2. Hormone và hệ nội tiết
+
+Hormone là chất truyền tin hóa học được tiết vào máu hoặc dịch mô để tác động lên tế bào đích.
+
+Ví dụ:
+- Insulin giúp điều hòa glucose máu.
+- Glucagon góp phần tăng glucose máu khi cần.
+- Hormone tuyến giáp ảnh hưởng đến chuyển hóa và phát triển.
+- Cortisol tham gia đáp ứng stress và điều hòa nhiều chức năng.
+- Adrenaline hỗ trợ phản ứng nhanh khi cơ thể cần huy động nguồn lực.
+
+Hormone hoạt động theo mạng lưới phản hồi; một chỉ số hormone đơn lẻ không phải lúc nào cũng đủ để giải thích tình trạng sức khỏe.
+
+## 8.3. Gan – trung tâm xử lý hóa học
+
+Gan tham gia chuyển hóa carbohydrate, lipid và protein; tổng hợp nhiều protein huyết tương; tạo mật; dự trữ một số vitamin và khoáng chất; biến đổi thuốc và nhiều chất khác. Gan có khả năng tái tạo đáng kể, nhưng điều đó không có nghĩa gan miễn nhiễm với tổn thương do rượu, virus, thuốc hoặc bệnh chuyển hóa.
+
+---
+
+# 9. Bộ xương, cơ bắp và vận động
+
+## 9.1. Bộ xương
+
+Bộ xương nâng đỡ cơ thể, bảo vệ cơ quan, tạo điểm bám cho cơ và tham gia điều hòa khoáng chất. Xương là mô sống, liên tục được tái cấu trúc bởi tế bào tạo xương và hủy xương.
+
+## 9.2. Khớp và sụn
+
+Khớp cho phép các xương chuyển động tương đối với nhau. Sụn khớp giúp giảm ma sát và phân bố lực. Sụn có khả năng tự sửa chữa hạn chế hơn nhiều mô khác, vì vậy tổn thương có thể kéo dài.
+
+## 9.3. Cơ co như thế nào?
+
+Cơ xương co nhờ tương tác giữa các sợi actin và myosin, sử dụng ATP và được điều khiển bởi tín hiệu thần kinh. Cơ không chỉ tạo chuyển động mà còn góp phần giữ tư thế, ổn định khớp và sinh nhiệt.
+
+## 9.4. Tập luyện và thích nghi
+
+Tập luyện đều đặn có thể cải thiện sức mạnh, sức bền tim phổi, độ nhạy insulin, sức khỏe xương và tinh thần. Cơ thể thích nghi trong quá trình phục hồi sau kích thích luyện tập, vì vậy nghỉ ngơi và ngủ cũng là phần của chương trình tập.
+
+Nguyên tắc an toàn:
+- Tăng khối lượng và cường độ từ từ.
+- Kết hợp sức bền, sức mạnh và vận động linh hoạt phù hợp.
+- Khởi động và chú ý kỹ thuật.
+- Dừng lại và đánh giá khi đau bất thường, khó thở, choáng hoặc đau ngực.
+
+---
+
+# 10. Thăng bằng và định hướng
+
+Thăng bằng là kết quả phối hợp của:
+- Hệ tiền đình ở tai trong.
+- Thị giác.
+- Cảm giác bản thể từ cơ, gân và khớp.
+- Tiểu não và các mạng lưới thần kinh.
+
+Khi quay đầu, hệ tiền đình nhận biết gia tốc góc; khi di chuyển, não kết hợp tín hiệu từ mắt và cơ thể để giữ tư thế. Rối loạn ở bất kỳ thành phần nào có thể gây chóng mặt hoặc mất thăng bằng. Chóng mặt mới xuất hiện dữ dội, kèm yếu liệt, nói khó, nhìn đôi hoặc đau đầu bất thường cần được đánh giá cấp cứu.
+
+---
+
+# 11. Hệ miễn dịch
+
+Hệ miễn dịch bảo vệ cơ thể trước tác nhân gây bệnh và tham gia giám sát tế bào bất thường.
+
+## 11.1. Miễn dịch bẩm sinh
+
+Đây là tuyến phản ứng nhanh, gồm hàng rào da – niêm mạc, tế bào thực bào, tế bào tiêu diệt tự nhiên, protein bổ thể và các tín hiệu viêm.
+
+## 11.2. Miễn dịch thích ứng
+
+- **Tế bào B:** có thể tạo kháng thể.
+- **Tế bào T:** tham gia điều phối miễn dịch và tiêu diệt tế bào nhiễm bệnh hoặc bất thường.
+- **Trí nhớ miễn dịch:** giúp phản ứng nhanh hơn khi gặp lại một kháng nguyên đã nhận diện.
+
+Vaccine huấn luyện hệ miễn dịch nhận biết tác nhân hoặc thành phần của tác nhân mà không cần trải qua bệnh tự nhiên tương ứng.
+
+## 11.3. Viêm: cần thiết nhưng có thể gây hại
+
+Viêm cấp tính là phản ứng bảo vệ trong nhiều tình huống. Tuy nhiên, viêm kéo dài hoặc mất điều hòa có thể góp phần gây tổn thương mô. Không nên đồng nhất mọi biểu hiện viêm với nhiễm khuẩn; cũng không nên tự dùng thuốc kháng viêm kéo dài mà không được tư vấn.
+
+---
+
+# 12. Phổi và hô hấp
+
+## 12.1. Đường đi của không khí
+
+Không khí đi qua mũi hoặc miệng, hầu, thanh quản, khí quản, phế quản và tiểu phế quản, cuối cùng đến các phế nang.
+
+## 12.2. Trao đổi khí
+
+Phế nang có thành rất mỏng và tiếp xúc với mạng mao mạch dày đặc. Oxy khuếch tán từ phế nang vào máu; carbon dioxide khuếch tán theo chiều ngược lại để được thở ra.
+
+Hemoglobin trong hồng cầu vận chuyển phần lớn oxy. Carbon dioxide được vận chuyển dưới nhiều dạng, trong đó phần lớn dưới dạng bicarbonate.
+
+## 12.3. Hô hấp không chỉ là “hít oxy”
+
+Hô hấp gồm thông khí, trao đổi khí ở phổi, vận chuyển khí trong máu và trao đổi khí ở mô. Hệ hô hấp phối hợp chặt chẽ với tim mạch và hệ thần kinh.
+
+Khói thuốc, bụi nghề nghiệp, ô nhiễm không khí và một số hóa chất có thể làm tổn thương đường thở hoặc mô phổi. Tránh hút thuốc và giảm phơi nhiễm có hại là biện pháp phòng ngừa quan trọng.
+
+---
+
+# 13. Dinh dưỡng và tiêu hóa
+
+## 13.1. Hành trình của thức ăn
+
+1. Miệng: nhai, làm ẩm và bắt đầu tiêu hóa.
+2. Thực quản: vận chuyển thức ăn bằng nhu động.
+3. Dạ dày: nhào trộn thức ăn, acid và enzyme hỗ trợ tiêu hóa.
+4. Ruột non: nơi tiêu hóa và hấp thu phần lớn chất dinh dưỡng.
+5. Ruột già: hấp thu nước, điện giải và tương tác với hệ vi sinh.
+6. Trực tràng và hậu môn: lưu trữ và thải phân.
+
+## 13.2. Các nhóm chất dinh dưỡng
+
+- **Carbohydrate:** nguồn năng lượng quan trọng.
+- **Protein:** cung cấp amino acid để xây dựng và sửa chữa mô.
+- **Chất béo:** cung cấp năng lượng, acid béo thiết yếu và hỗ trợ hấp thu vitamin tan trong dầu.
+- **Vitamin và khoáng chất:** tham gia enzyme, cấu trúc xương, dẫn truyền thần kinh và nhiều quá trình khác.
+- **Chất xơ:** hỗ trợ hoạt động ruột và cung cấp cơ chất cho một số vi sinh vật đường ruột.
+- **Nước:** cần thiết cho vận chuyển, phản ứng hóa học và điều hòa nhiệt.
+
+## 13.3. Dạ dày không hấp thu phần lớn chất dinh dưỡng
+
+Dạ dày chủ yếu dự trữ, nhào trộn và xử lý thức ăn. Ruột non mới là nơi hấp thu phần lớn chất dinh dưỡng nhờ diện tích bề mặt lớn với các nếp gấp, nhung mao và vi nhung mao.
+
+## 13.4. Ăn uống là vấn đề của tổng thể
+
+Không có một thực phẩm đơn lẻ nào “thải độc”, chữa mọi bệnh hoặc thay thế chế độ ăn cân đối. Chất lượng khẩu phần nên được đánh giá qua tổng thể: đa dạng thực phẩm, rau quả, nguồn protein phù hợp, chất béo lành mạnh, chất xơ, lượng muối và đường tự do hợp lý, cùng nhu cầu cá nhân.
+
+---
+
+# 14. Thận, gan và hệ bài tiết
+
+## 14.1. Thận
+
+Thận lọc huyết tương, điều chỉnh nước và điện giải, tham gia kiểm soát pH, huyết áp và tạo hormone liên quan đến hồng cầu và chuyển hóa vitamin D.
+
+Đơn vị chức năng của thận là nephron. Mỗi nephron lọc dịch, tái hấp thu những chất cơ thể cần và bài tiết thêm một số chất vào dịch ống thận để tạo nước tiểu.
+
+## 14.2. Nước tiểu không đơn thuần là “nước bẩn”
+
+Nước tiểu phản ánh quá trình điều chỉnh nội môi. Màu sắc và lượng nước tiểu chịu ảnh hưởng của lượng nước uống, thức ăn, thuốc và tình trạng sức khỏe. Thay đổi kéo dài hoặc kèm đau, sốt, tiểu máu, phù hay khó thở cần được đánh giá y tế.
+
+## 14.3. Gan và thận phối hợp
+
+Gan biến đổi nhiều chất; thận lọc và bài tiết nhiều sản phẩm hòa tan trong nước. Hai cơ quan có vai trò khác nhau nhưng phối hợp để duy trì cân bằng hóa học.
+
+---
+
+# 15. Giấc ngủ và đồng hồ sinh học
+
+Giấc ngủ là trạng thái sinh học chủ động, không phải cơ thể đơn giản “tắt máy”.
+
+## 15.1. Các giai đoạn ngủ
+
+Giấc ngủ gồm các giai đoạn NREM và REM, luân phiên theo chu kỳ trong đêm. Các giai đoạn có vai trò khác nhau trong phục hồi, điều hòa cảm xúc, trí nhớ và hoạt động não.
+
+## 15.2. Nhịp sinh học
+
+Đồng hồ sinh học điều phối chu kỳ ngủ – thức, thân nhiệt, hormone và nhiều chức năng khác. Ánh sáng, đặc biệt ánh sáng vào thời điểm sinh học không phù hợp, có thể làm thay đổi nhịp này.
+
+## 15.3. Thiếu ngủ ảnh hưởng ra sao?
+
+Thiếu ngủ có thể làm giảm chú ý, trí nhớ làm việc, khả năng điều hòa cảm xúc và hiệu suất vận động. Kéo dài còn liên quan đến nhiều nguy cơ chuyển hóa và tim mạch.
+
+Thói quen hỗ trợ giấc ngủ:
+- Duy trì giờ ngủ và thức tương đối ổn định.
+- Tạo môi trường ngủ tối, yên tĩnh, dễ chịu.
+- Hạn chế caffeine vào thời điểm gần giờ ngủ.
+- Tránh dùng rượu như thuốc ngủ.
+- Trao đổi với nhân viên y tế nếu ngáy to, ngưng thở khi ngủ hoặc buồn ngủ ban ngày quá mức.
+
+---
+
+# 16. Sinh sản, thụ thai và phát triển
+
+Hệ sinh sản tạo giao tử và hỗ trợ quá trình sinh sản. Quá trình thụ tinh kết hợp vật liệu di truyền từ tinh trùng và noãn để hình thành hợp tử. Hợp tử phân chia, phát triển thành phôi và sau đó là thai.
+
+Sự phát triển trước sinh phụ thuộc vào di truyền, môi trường tử cung, sức khỏe người mang thai, dinh dưỡng, thuốc và các yếu tố phơi nhiễm. Chăm sóc tiền sản và tư vấn y tế giúp giảm một số nguy cơ có thể phòng tránh.
+
+Cơ thể con người phát triển liên tục sau sinh: tăng trưởng, trưởng thành sinh dục, thay đổi thành phần cơ thể, lão hóa và suy giảm dần một số chức năng theo thời gian. Tốc độ thay đổi khác nhau đáng kể giữa các cá nhân.
+
+---
+
+# 17. Đau, stress và phản ứng thần kinh
+
+## 17.1. Đau là trải nghiệm sinh học và tâm lý
+
+Đau là trải nghiệm cảm giác và cảm xúc liên quan hoặc giống với trải nghiệm liên quan đến tổn thương mô. Cường độ đau không luôn tỷ lệ trực tiếp với mức độ tổn thương nhìn thấy được.
+
+Thụ thể đau phát hiện kích thích có nguy cơ gây hại; tín hiệu được truyền qua tủy sống và xử lý ở não. Não có thể điều chỉnh tín hiệu đau thông qua các cơ chế ức chế và tăng cường.
+
+## 17.2. Stress cấp tính và kéo dài
+
+Stress cấp tính có thể huy động năng lượng và tăng sự cảnh giác. Stress kéo dài có thể ảnh hưởng đến giấc ngủ, miễn dịch, chuyển hóa, huyết áp và sức khỏe tinh thần.
+
+Các biện pháp hỗ trợ gồm vận động phù hợp, ngủ đủ, kỹ thuật thư giãn, duy trì kết nối xã hội và tìm trợ giúp chuyên môn khi cần. Không nên xem stress là nguyên nhân duy nhất của mọi triệu chứng.
+
+---
+
+# 18. Bệnh tật, ung thư và lão hóa
+
+## 18.1. Bệnh có thể phát sinh từ nhiều tầng
+
+Nguyên nhân bệnh có thể liên quan đến gene, nhiễm trùng, môi trường, dinh dưỡng, miễn dịch, chuyển hóa, chấn thương và quá trình lão hóa. Nhiều bệnh là kết quả tương tác của nhiều yếu tố chứ không có một nguyên nhân đơn giản.
+
+## 18.2. Ung thư là gì?
+
+Ung thư là nhóm bệnh trong đó một số tế bào tích lũy biến đổi và phát triển mất kiểm soát, có thể xâm lấn mô lân cận hoặc di căn. Ung thư không phải một bệnh duy nhất; mỗi loại có sinh học, nguy cơ và phương pháp điều trị khác nhau.
+
+Các yếu tố nguy cơ có thể gồm thuốc lá, một số nhiễm trùng, tia cực tím, rượu, một số phơi nhiễm nghề nghiệp, tuổi và yếu tố di truyền. Có yếu tố nguy cơ không đồng nghĩa chắc chắn mắc bệnh; không có yếu tố nguy cơ rõ ràng cũng không loại trừ bệnh.
+
+## 18.3. Lão hóa
+
+Lão hóa là quá trình nhiều chiều, liên quan đến tích lũy tổn thương phân tử, thay đổi chức năng tế bào, suy giảm khả năng sửa chữa và biến đổi hệ miễn dịch – nội tiết. Không có một “công tắc lão hóa” duy nhất.
+
+Vận động, dinh dưỡng hợp lý, ngủ, không hút thuốc, hạn chế rượu, tiêm chủng và chăm sóc dự phòng có thể hỗ trợ sức khỏe khi tuổi tăng, nhưng không thể ngăn hoàn toàn lão hóa.
+
+---
+
+# 19. Y học hiện đại: sức mạnh và giới hạn
+
+Y học hiện đại kết hợp quan sát lâm sàng, sinh học, thống kê, công nghệ chẩn đoán và thử nghiệm điều trị.
+
+## 19.1. Chẩn đoán không phải một con số đơn lẻ
+
+Bác sĩ thường kết hợp:
+- Bệnh sử và triệu chứng.
+- Khám lâm sàng.
+- Xét nghiệm.
+- Chẩn đoán hình ảnh.
+- Tiền sử gia đình và yếu tố nguy cơ.
+- Diễn biến theo thời gian.
+
+Một xét nghiệm có thể có dương tính giả hoặc âm tính giả. Kết quả cần được diễn giải theo xác suất trước xét nghiệm, ngưỡng tham chiếu và hoàn cảnh cụ thể.
+
+## 19.2. Thử nghiệm lâm sàng và bằng chứng
+
+Một phương pháp điều trị nên được đánh giá qua chất lượng nghiên cứu, nhóm đối chứng, cỡ mẫu, lợi ích tuyệt đối, tác dụng phụ và khả năng áp dụng cho người bệnh cụ thể.
+
+Cần phân biệt:
+- Tương quan và quan hệ nhân quả.
+- Kết quả trên động vật và hiệu quả ở người.
+- Kết quả ban đầu và bằng chứng đã được lặp lại.
+- Lợi ích tương đối và lợi ích tuyệt đối.
+
+## 19.3. Thuốc không phải lúc nào cũng vô hại
+
+Thuốc có chỉ định, liều dùng, chống chỉ định và tương tác. Không tự ý phối hợp thuốc, dùng thuốc kê đơn của người khác hoặc thay đổi phác đồ điều trị mà không hỏi người có chuyên môn.
+
+---
+
+# 20. Những nguyên tắc thực tế để chăm sóc cơ thể
+
+Đây là các nguyên tắc sức khỏe cộng đồng có nền tảng tương đối vững; cách áp dụng cần điều chỉnh theo tuổi, bệnh nền, thể trạng, công việc và hoàn cảnh.
+
+1. **Không hút thuốc:** tránh thuốc lá và khói thuốc thụ động.
+2. **Vận động thường xuyên:** kết hợp hoạt động aerobic và tăng cường cơ theo khả năng.
+3. **Ăn đa dạng:** ưu tiên thực phẩm ít chế biến, rau quả, đậu, ngũ cốc nguyên hạt và nguồn protein phù hợp.
+4. **Ngủ đủ và đều:** coi giấc ngủ là một phần của chăm sóc sức khỏe.
+5. **Uống nước phù hợp:** nhu cầu thay đổi theo thời tiết, vận động, chế độ ăn và bệnh lý.
+6. **Tiêm chủng:** theo khuyến cáo phù hợp với tuổi và nguy cơ.
+7. **Khám dự phòng:** lựa chọn sàng lọc dựa trên tuổi, giới tính sinh học, tiền sử và hướng dẫn y tế.
+8. **Bảo vệ da và thính giác:** chống nắng, tránh tiếng ồn lớn và dùng bảo hộ khi cần.
+9. **Sử dụng thuốc có trách nhiệm:** không tự lạm dụng kháng sinh, thuốc giảm đau hoặc thực phẩm bổ sung.
+10. **Quan tâm sức khỏe tinh thần:** tìm hỗ trợ chuyên môn khi triệu chứng kéo dài hoặc ảnh hưởng sinh hoạt.
+
+**Lưu ý:** Đây là tài liệu giáo dục, không thay thế khám, chẩn đoán hoặc điều trị. Đau ngực, khó thở nặng, dấu hiệu đột quỵ, mất ý thức, chảy máu nghiêm trọng hoặc phản ứng dị ứng nặng cần được cấp cứu.
+
+---
+
+# 21. Các câu hỏi tự kiểm tra
+
+1. Vì sao cơ thể được xem là một hệ thống thống nhất chứ không phải các cơ quan độc lập?
+2. Hằng định nội môi là gì? Nêu một ví dụ về phản hồi âm.
+3. Ty thể tham gia quá trình tạo năng lượng như thế nào?
+4. Vì sao hai loại tế bào có thể mang cùng DNA nhưng có chức năng khác nhau?
+5. Hệ vi sinh đường ruột có thể tác động đến cơ thể qua những cơ chế nào?
+6. Tín hiệu thần kinh truyền qua synapse ra sao?
+7. Máu đi qua tim và phổi theo trình tự nào?
+8. Vì sao mao mạch thích hợp cho trao đổi chất?
+9. Thận điều chỉnh nước và điện giải bằng cách nào?
+10. Vì sao ruột non là nơi hấp thu chất dinh dưỡng chủ yếu?
+11. Miễn dịch bẩm sinh khác miễn dịch thích ứng ở điểm nào?
+12. Giấc ngủ ảnh hưởng đến trí nhớ và chuyển hóa ra sao?
+13. Vì sao đau không luôn tỷ lệ với mức tổn thương mô?
+14. Ung thư hình thành như thế nào ở mức tế bào?
+15. Vì sao không thể kết luận bệnh chỉ từ một kết quả xét nghiệm?
+
+## Gợi ý đáp án ngắn
+
+1. Các hệ trao đổi vật chất, năng lượng và tín hiệu với nhau.
+2. Cơ chế giữ biến số trong vùng phù hợp; ví dụ điều hòa glucose máu.
+3. Ty thể tham gia các con đường chuyển hóa tạo ATP.
+4. Vì mỗi loại tế bào điều hòa biểu hiện gene khác nhau.
+5. Qua chuyển hóa chất xơ, sản phẩm lên men, hàng rào ruột và tương tác miễn dịch.
+6. Qua chất dẫn truyền thần kinh hoặc truyền điện trực tiếp ở một số synapse.
+7. Cơ thể → tim phải → phổi → tim trái → cơ thể.
+8. Thành mỏng, diện tích lớn và mạng lưới phân bố rộng.
+9. Bằng lọc, tái hấp thu và bài tiết tại nephron.
+10. Vì có diện tích hấp thu rất lớn và hệ vận chuyển chuyên hóa.
+11. Miễn dịch bẩm sinh phản ứng nhanh; miễn dịch thích ứng đặc hiệu và có trí nhớ.
+12. Giấc ngủ tham gia điều hòa mạng lưới thần kinh, cảm xúc và nhiều quá trình chuyển hóa.
+13. Vì não điều biến tín hiệu đau và trải nghiệm đau có nhiều thành phần.
+14. Do tích lũy biến đổi làm rối loạn kiểm soát tăng trưởng và sống còn của tế bào.
+15. Vì xét nghiệm có giới hạn và phải được diễn giải trong bối cảnh lâm sàng.
+
+---
+
+# 22. Thuật ngữ cốt lõi
+
+| Thuật ngữ | Giải thích ngắn |
+|---|---|
+| Anatomy | Giải phẫu học – nghiên cứu cấu trúc cơ thể |
+| Physiology | Sinh lý học – nghiên cứu chức năng |
+| Cell | Tế bào |
+| Tissue | Mô |
+| Organ | Cơ quan |
+| Homeostasis | Hằng định nội môi |
+| Metabolism | Chuyển hóa |
+| ATP | Phân tử trung gian cung cấp năng lượng |
+| DNA | Vật liệu di truyền chủ yếu |
+| Gene expression | Biểu hiện gene |
+| Neuron | Tế bào thần kinh |
+| Synapse | Khớp nối truyền tín hiệu |
+| Hormone | Chất truyền tin hóa học |
+| Microbiome | Hệ gene của cộng đồng vi sinh vật |
+| Immunity | Miễn dịch |
+| Inflammation | Viêm |
+| Apoptosis | Chết tế bào theo chương trình |
+| Cancer | Ung thư |
+| Circadian rhythm | Nhịp sinh học gần 24 giờ |
+| Nephron | Đơn vị chức năng của thận |
+| Alveolus | Phế nang |
+| Neuroplasticity | Tính mềm dẻo thần kinh |
+
+---
+
+# 23. Tài liệu tham khảo và đọc thêm
+
+Các nguồn dưới đây được chọn để người đọc kiểm chứng và đào sâu. Nội dung trong tài liệu này là phần diễn giải tổng hợp, không phải trích nguyên văn từ các nguồn.
+
+## Tác phẩm định hướng
+
+1. Bill Bryson, *The Body: A Guide for Occupants*, Doubleday / Transworld, 2019.  
+   - Trang nhà xuất bản Penguin: https://www.penguin.co.uk/books/420526/the-body-by-bryson-bill/9780552779906
+   - Giới thiệu của Royal Society: https://royalsociety.org/medals-and-prizes/science-book-prize/books/2020/the-body/
+
+## Giải phẫu và sinh lý học
+
+2. MedlinePlus – Anatomy: https://medlineplus.gov/anatomy.html  
+3. National Cancer Institute – SEER Training, Introduction to the Human Body: https://training.seer.cancer.gov/anatomy/body/  
+4. Cleveland Clinic – Human Body Anatomy: https://my.clevelandclinic.org/health/body/human-body-anatomy
+
+## Cách đọc tài liệu khoa học
+
+- Ưu tiên hướng dẫn của cơ quan y tế, tổng quan hệ thống và nghiên cứu có phương pháp rõ ràng.
+- Kiểm tra ngày cập nhật, đối tượng nghiên cứu và giới hạn của kết quả.
+- Không biến một nghiên cứu đơn lẻ thành lời khuyên phổ quát.
+- Với quyết định sức khỏe cá nhân, cần trao đổi với nhân viên y tế đủ chuyên môn.
+
+---
+
+## Lời kết
+
+Cơ thể người vừa quen thuộc vừa kỳ lạ. Ta sống trong nó mỗi ngày nhưng phần lớn hoạt động của nó diễn ra ngoài ý thức: tế bào sửa chữa DNA, tim điều chỉnh nhịp, thận thay đổi lượng nước tiểu, hệ miễn dịch nhận diện tác nhân lạ và não liên tục dự đoán thế giới.
+
+Hiểu cơ thể không chỉ để ghi nhớ tên các cơ quan. Điều quan trọng hơn là nhìn thấy sự phối hợp giữa cấu trúc, chức năng, môi trường và thời gian. Khi hiểu được những mối liên hệ ấy, ta có nền tảng tốt hơn để đọc thông tin sức khỏe, đặt câu hỏi đúng và chăm sóc bản thân một cách tỉnh táo.
+"""
+out = "/mnt/data/cam_nang_chuyen_sau_co_the_nguoi.md"
+pypandoc.convert_text(content, "md", format="md", outputfile=out, extra_args=["--standalone"])
+print(out, os.path.getsize(out))

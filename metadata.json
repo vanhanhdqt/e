@@ -1,0 +1,6 @@
+{
+  "name": "Cẩm nang chuyên sâu về cơ thể người",
+  "description": "Sách huấn luyện và đào tạo khoa học phổ thông về cấu trúc, chức năng, khả năng tự sửa chữa và giới hạn của cơ thể người với mô phỏng tương tác, câu hỏi tự kiểm tra và từ điển thuật ngữ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
